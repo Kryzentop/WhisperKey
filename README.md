@@ -1,6 +1,10 @@
 <div align="center">
   <img src="./assets/banner.png" alt="WhisperKey banner" width="100%" />
 </div>
+<p align="center">
+  <a href="https://github.com/Kryzentop/WhisperKey/actions/workflows/ci.yml"><img src="https://github.com/Kryzentop/WhisperKey/actions/workflows/ci.yml/badge.svg" alt="WhisperKey CI" /></a>
+</p>
+
 <div align="center">
   <a href="https://github.com/Kryzentop/WhisperKey/releases/latest"><img src="https://img.shields.io/badge/Download-v1.0.0%20(macOS%20Apple%20Silicon)-238636?style=for-the-badge&logo=apple&logoColor=white" alt="Download WhisperKey v1.0.0" /></a>
 </div>
