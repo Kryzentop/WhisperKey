@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./assets/banner.png" alt="WhisperKey banner" width="100%" />
+</div>
+
 # WhisperKey
 
 **100% local, privacy-first voice-to-text for macOS.**  
