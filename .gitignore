@@ -1,0 +1,21 @@
+# Build artifacts
+build/
+.build/
+*.dSYM/
+
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Xcode / SwiftPM
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+.swiftpm/
+
+# Local Whisper models (never commit large weights)
+models/
+*.bin
+*.gguf
